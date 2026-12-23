@@ -13,7 +13,6 @@ MAL->TVDB: Title
 57779->370761: Dorohedoro Season 2
 58788->449723: Ikoku Nikki
 58929->450475: Koukaku Kidoutai (TV)
-59088->393478: Tokyo Revengers: Santen Sensou-hen
 59193->371310: Mushoku Tensei III: Isekai Ittara Honki Dasu
 59229->355480: Enen no Shouboutai: San no Shou Part 2
 59708->329822: Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season: 2-nensei-hen 1 Gakki
