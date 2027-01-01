@@ -3,32 +3,21 @@ MAL->TVDB: Title
 235->72454: Meitantei Conan
 49233->315500: Youjo Senki II
 51553->418666: Tongari Boushi no Atelier
-55772->338455: Golden Kamuy: Saishuushou
 55809->433335: Xian Ni
-55825->402474: Jigokuraku 2nd Season
-55830->436779: Fate/strange Fake
-56009->437266: Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku
 56524->392226: Tunshi Xingkong 4th Season
-57658->377543: Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen
 57779->370761: Dorohedoro Season 2
-58788->449723: Ikoku Nikki
 58929->450475: Koukaku Kidoutai (TV)
 59193->371310: Mushoku Tensei III: Isekai Ittara Honki Dasu
-59229->355480: Enen no Shouboutai: San no Shou Part 2
 59708->329822: Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season: 2-nensei-hen 1 Gakki
 59970->352408: Tensei shitara Slime Datta Ken 4th Season
-59978->424536: Sousou no Frieren 2nd Season
 59983->445829: Tsue to Tsurugi no Wistoria Season 2
-60058->421069: [Oshi no Ko] 3rd Season
 60310->369144: Mairimashita! Iruma-kun 4th Season
-60427->457372: Gnosia
 60636->74796: Bleach: Sennen Kessen-hen - Kashin-tan
 61048->460501: Neko to Ryuu
 61240->461544: Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den
 61280->461714: Kore Kaite Shine
 61316->305089: Re:Zero kara Hajimeru Isekai Seikatsu 4th Season
 61323->429934: Ao no Hako Season 2
-61335->433953: Medalist 2nd Season
 61469->262954: Steel Ball Run: JoJo no Kimyou na Bouken
 61483->462561: Tenmaku no Jaadugar
 61578->463051: Seitokai ni mo Ana wa Aru!
@@ -44,7 +33,6 @@ MAL->TVDB: Title
 62568->355774: Dr. Stone: Science Future Part 3
 62811->432050: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season
 62936->470520: Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.
-63019->470980: Prism Rondo
 63367->473154: Dragon Ball Super: Beerus
 63375->473228: Nippon Sangoku
 63409->473460: Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.
